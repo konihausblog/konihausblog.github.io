@@ -172,6 +172,12 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://blog.konihaus.ch/en/insights/voice-control-swiss-german/"/>
   </url>
   <url>
+    <loc>https://blog.konihaus.ch/de/insights/startup-technik-fast-gratis/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://blog.konihaus.ch/de/insights/startup-technik-fast-gratis/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://blog.konihaus.ch/en/insights/almost-free-startup-tech-stack/"/>
+  </url>
+  <url>
     <loc>https://blog.konihaus.ch/de/insights/strompreise-2027/</loc>
     <lastmod>2026-11-05</lastmod>
     <xhtml:link rel="alternate" hreflang="de" href="https://blog.konihaus.ch/de/insights/strompreise-2027/"/>
@@ -223,6 +229,12 @@
     <lastmod>2026-11-11</lastmod>
     <xhtml:link rel="alternate" hreflang="de" href="https://blog.konihaus.ch/de/insights/adhs-im-alltag/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://blog.konihaus.ch/en/insights/adhd-at-home/"/>
+  </url>
+  <url>
+    <loc>https://blog.konihaus.ch/en/insights/almost-free-startup-tech-stack/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://blog.konihaus.ch/de/insights/startup-technik-fast-gratis/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://blog.konihaus.ch/en/insights/almost-free-startup-tech-stack/"/>
   </url>
   <url>
     <loc>https://blog.konihaus.ch/en/insights/apple-homeview-switzerland/</loc>
