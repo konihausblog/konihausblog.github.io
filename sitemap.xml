@@ -38,6 +38,12 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://blog.konihaus.ch/en/insights/dementia-at-home/"/>
   </url>
   <url>
+    <loc>https://blog.konihaus.ch/de/insights/einbruchschutz-smart-home-schweiz/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://blog.konihaus.ch/de/insights/einbruchschutz-smart-home-schweiz/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://blog.konihaus.ch/en/insights/burglary-protection-smart-home-switzerland/"/>
+  </url>
+  <url>
     <loc>https://blog.konihaus.ch/de/insights/energieeffizienz/</loc>
     <lastmod>2026-09-02</lastmod>
   </url>
@@ -259,6 +265,12 @@
     <lastmod>2026-11-18</lastmod>
     <xhtml:link rel="alternate" hreflang="de" href="https://blog.konihaus.ch/de/insights/balkonkraftwerk-schweiz/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://blog.konihaus.ch/en/insights/balcony-solar-switzerland/"/>
+  </url>
+  <url>
+    <loc>https://blog.konihaus.ch/en/insights/burglary-protection-smart-home-switzerland/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://blog.konihaus.ch/de/insights/einbruchschutz-smart-home-schweiz/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://blog.konihaus.ch/en/insights/burglary-protection-smart-home-switzerland/"/>
   </url>
   <url>
     <loc>https://blog.konihaus.ch/en/insights/christmas-lights-autopilot/</loc>
