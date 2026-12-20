@@ -476,7 +476,7 @@ function applyDeepLinkedPackage() {
   const currentHash = window.location.hash.slice(1); 
   if (!currentHash) return;
 
-  if(currentHash === 'packages') {
+  if(currentHash === 'prices') {
     requestAnimationFrame(() => {
       const card = document.querySelectorAll('.pkg-grid > .pkg')[tier - 1];
       if (!card) return;
